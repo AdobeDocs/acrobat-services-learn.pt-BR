@@ -67,7 +67,7 @@ A API de incorporação do PDF é uma API JavaScript gratuita para incorporar PD
             <div class="card-image">
                 <figure class="image x-is-16by9">
                     <a href="https://experienceleague.adobe.com/pt-br/docs/events/adobe-developers-live-recordings/2021/oct2021/pdf-embed-api" title="Use os PDF na Web como um profissional" target="_self" rel="referrer">
-                        <img class="is-bordered-r-small" src="https://video.tv.adobe.com/v/337602/?quality=12&hidetitle=true&format=jpeg&nocache=1736799089651" alt="Use os PDF na Web como um profissional"
+                        <img class="is-bordered-r-small" src="https://video.tv.adobe.com/v/3456146/?captions=por_br&quality=12&hidetitle=true&format=jpeg&nocache=1736799089651" alt="Use os PDF na Web como um profissional"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>

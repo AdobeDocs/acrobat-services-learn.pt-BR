@@ -35,4 +35,4 @@ ht-degree: 0%
 
 Saiba como automatizar a extração de conteúdo de um documento PDF usando a API de extração de PDF. A extração de conteúdo de PDF ajuda a desbloquear dados essenciais para os negócios, que podem ser usados para uma variedade de processos downstream.
 
->[!VIDEO](https://video.tv.adobe.com/v/3428294?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3446683?captions=por_br&hidetitle=true)
