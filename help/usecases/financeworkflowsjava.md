@@ -47,7 +47,7 @@ Neste tutorial prático, saiba como usar APIs do [!DNL Adobe Acrobat Services] p
 
 * [API de serviços PDF](https://opensource.adobe.com/pdftools-sdk-docs/release/latest/index.html)
 
-* [API de inserção de PDF](https://www.adobe.com/devnet-docs/dcsdk_io/viewSDK/index.html)
+* [API de inserção de PDF](https://www.adobe.com/br/devnet-docs/dcsdk_io/viewSDK/index.html)
 
 * [Amostras de projeto](https://github.com/adobe/pdftools-java-sdk-samples)
 

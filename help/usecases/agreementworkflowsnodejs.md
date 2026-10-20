@@ -46,7 +46,7 @@ Neste tutorial prático, saiba como adicionar serviços PDF a um aplicativo Node
 
 * [API de serviços PDF](https://opensource.adobe.com/pdftools-sdk-docs/release/latest/index.html)
 
-* [API de inserção de PDF](https://www.adobe.com/devnet-docs/dcsdk_io/viewSDK/index.html)
+* [API de inserção de PDF](https://www.adobe.com/br/devnet-docs/dcsdk_io/viewSDK/index.html)
 
 * [API do Adobe Sign](https://developer.adobe.com/adobesign-api/)
 

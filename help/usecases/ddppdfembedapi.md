@@ -46,7 +46,7 @@ Neste tutorial prático, saiba como exibir documentos PDF incorporados dentro de
 
 ## APIs e recursos relevantes
 
-* [PDF Embed API](https://www.adobe.com/devnet-docs/dcsdk_io/viewSDK/index.html)
+* [PDF Embed API](https://www.adobe.com/br/devnet-docs/dcsdk_io/viewSDK/index.html)
 
 * [API de serviços PDF](https://opensource.adobe.com/pdftools-sdk-docs/release/latest/index.html)
 
