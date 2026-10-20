@@ -292,7 +292,7 @@ Para adicionar suporte do Adobe Analytics ao visualizador, siga as instruções 
 >
 >Sua página da Web já precisa ter o Adobe Analytics carregado na página no cabeçalho.
 
-Navegue até a [documentação do Adobe Analytics](https://www.adobe.com/devnet-docs/dcsdk_io/viewSDK/howtodata.html#adobe-analytics) e revise se você já tem o Adobe Analytics habilitado na sua página da Web. Siga as instruções para configurar um conjunto de relatórios.
+Navegue até a [documentação do Adobe Analytics](https://www.adobe.com/br/devnet-docs/dcsdk_io/viewSDK/howtodata.html#adobe-analytics) e revise se você já tem o Adobe Analytics habilitado na sua página da Web. Siga as instruções para configurar um conjunto de relatórios.
 
 ### Google Analytics
 

@@ -61,7 +61,7 @@ O aplicativo tem os seguintes recursos:
 
 * [API de serviços PDF](https://opensource.adobe.com/pdftools-sdk-docs/release/latest/index.html)
 
-* [API de inserção de PDF](https://www.adobe.com/devnet-docs/dcsdk_io/viewSDK/index.html)
+* [API de inserção de PDF](https://www.adobe.com/br/devnet-docs/dcsdk_io/viewSDK/index.html)
 
 * [Código do projeto](https://github.com/contentlab-io/adobe_reviews_and_approvals)
 
@@ -399,7 +399,7 @@ Registre um retorno de chamada de exibição de PDF para a SAVE_API que faz uplo
   );
 ```
 
-Comentários e anotações nos documentos de rascunho agora são salvos no servidor. Você pode [ler mais sobre como os retornos de chamada](https://www.adobe.com/devnet-docs/dcsdk_io/viewSDK/howtos_ui.html#callbacks-workflows) se ajustam ao fluxo de trabalho. Por exemplo, [retornos de chamada de status](https://www.adobe.com/devnet-docs/dcsdk_io/viewSDK/howtos_ui.html#status-callback) ajudam a lidar com conflitos de arquivos se várias pessoas quiserem revisar e comentar no mesmo documento simultaneamente.
+Comentários e anotações nos documentos de rascunho agora são salvos no servidor. Você pode [ler mais sobre como os retornos de chamada](https://www.adobe.com/br/devnet-docs/dcsdk_io/viewSDK/howtos_ui.html#callbacks-workflows) se ajustam ao fluxo de trabalho. Por exemplo, [retornos de chamada de status](https://www.adobe.com/br/devnet-docs/dcsdk_io/viewSDK/howtos_ui.html#status-callback) ajudam a lidar com conflitos de arquivos se várias pessoas quiserem revisar e comentar no mesmo documento simultaneamente.
 
 Na etapa final, combine todos os documentos editados em um arquivo de PDF usando a API de serviços do PDF.
 

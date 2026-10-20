@@ -47,7 +47,7 @@ Para iniciar, configure um aplicativo Web Node.js simples com base em Express. O
 
 ## [!DNL Acrobat Services] APIs relevantes
 
-* [PDF Embed API](https://www.adobe.com/devnet-docs/dcsdk_io/viewSDK/index.html)
+* [PDF Embed API](https://www.adobe.com/br/devnet-docs/dcsdk_io/viewSDK/index.html)
 
 * [API de serviços PDF](https://opensource.adobe.com/pdftools-sdk-docs/release/latest/index.html)
 
@@ -294,7 +294,7 @@ Este tutorial prático abordou como usar o Node.js com [!DNL Acrobat Services] p
 
 O [!DNL Acrobat Services] ajuda a adicionar funções importantes de manuseio de documentos ao seu site ou aplicativo. Se quiser aprofundar-se no que essas APIs podem fazer, consulte a seguinte documentação do quickstart:
 
-* [PDF Embed API](https://www.adobe.com/devnet-docs/dcsdk_io/viewSDK/index.html)
+* [PDF Embed API](https://www.adobe.com/br/devnet-docs/dcsdk_io/viewSDK/index.html)
 
 * [API de serviços PDF](https://opensource.adobe.com/pdftools-sdk-docs/release/latest/index.html)
 

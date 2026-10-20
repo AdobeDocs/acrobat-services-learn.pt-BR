@@ -50,7 +50,7 @@ Este tutorial envolve um pouco de programação ao explorar a conversão de cont
 
 * [API de geração de documento Adobe](https://developer.adobe.com/document-services/apis/doc-generation)
 
-* [API de inserção de PDF](https://www.adobe.com/devnet-docs/dcsdk_io/viewSDK/index.html)
+* [API de inserção de PDF](https://www.adobe.com/br/devnet-docs/dcsdk_io/viewSDK/index.html)
 
 * [API do Adobe Sign](https://developer.adobe.com/adobesign-api/)
 
