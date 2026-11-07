@@ -32,4 +32,4 @@ ht-degree: 0%
 
 Saiba como gerar documentos automaticamente em escala chamando a API de geração de documento usando o Adobe PDF Services Connector no Microsoft Power Automate.
 
->[!VIDEO](https://video.tv.adobe.com/v/3428227?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506377?captions=por_br&hidetitle=true)

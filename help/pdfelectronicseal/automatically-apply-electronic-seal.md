@@ -32,4 +32,4 @@ ht-degree: 0%
 
 Saiba como aplicar um selo eletrônico inviolável a PDF em escala usando um certificado digital de terceiros baseado em nuvem. Um selo eletrônico é como o carimbo de uma organização em um papel, mas é mais seguro. Os selos eletrônicos ajudam a verificar a identidade e a integridade de documentos oficiais, como faturas e demonstrativos financeiros, reduzindo o risco em sua organização e comprovando que os documentos não foram adulterados. Eles também ajudam a garantir a conformidade legal de documentos para vários fluxos de trabalho legais e normativos.
 
->[!VIDEO](https://video.tv.adobe.com/v/3428346?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3506391?captions=por_br&hidetitle=true)
