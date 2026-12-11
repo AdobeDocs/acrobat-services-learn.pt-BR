@@ -35,11 +35,9 @@ topic_v2:
     internal-label: Customer experience
 source-git-commit: 0110d2606056220c4236fe2f0e3afbfc112746e7
 workflow-type: tm+mt
-source-wordcount: 1391
+source-wordcount: '1391'
 ht-degree: 0%
-
 ---
-
 # Criação e edição de relatórios
 
 ![Banner do herói do caso de uso](assets/UseCaseReportHero.jpg)
@@ -58,7 +56,7 @@ Neste tutorial prático, aprenda a usar o SDK de serviços de PDF em um ambiente
 
 * [API de serviços PDF](https://opensource.adobe.com/pdftools-sdk-docs/release/latest/index.html)
 
-* [API de inserção de PDF](https://www.adobe.com/br/devnet-docs/dcsdk_io/viewSDK/index.html)
+* [API de inserção de PDF](https://www.adobe.com/devnet-docs/dcsdk_io/viewSDK/index.html)
 
 ## Painel de relatórios do Campaign para clientes
 
