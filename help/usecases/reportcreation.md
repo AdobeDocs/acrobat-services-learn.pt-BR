@@ -56,7 +56,7 @@ Neste tutorial prático, aprenda a usar o SDK de serviços de PDF em um ambiente
 
 * [API de serviços PDF](https://opensource.adobe.com/pdftools-sdk-docs/release/latest/index.html)
 
-* [API de inserção de PDF](https://www.adobe.com/devnet-docs/dcsdk_io/viewSDK/index.html)
+* [API de inserção de PDF](https://www.adobe.com/br/devnet-docs/dcsdk_io/viewSDK/index.html)
 
 ## Painel de relatórios do Campaign para clientes
 
